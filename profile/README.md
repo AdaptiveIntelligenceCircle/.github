@@ -1,4 +1,4 @@
-# Adaptive Intelligence Circle Foundation
+# Adaptive Intelligence Circle (AIC) Open Platform for Technical and Community Coordination.
 
 > **Building the Next Generation of Civilizational Protocol.**
 
