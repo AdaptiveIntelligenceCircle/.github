@@ -89,15 +89,15 @@ Together, these projects form a **distributed cognitive infrastructure** — bri
 
 ---
 
-## 🌐 Strategic Collaborations (as of 10/2026)
+## 🌐 International Ecosystem (as of 10/2026)
 
-<img src="./Designers.png" alt="Logo" />
+<!-- <img src="./Designers.png" alt="Logo" /> -->
 
 - **The IO Foundation / Estonia** — legal & institutional backbone.  
 - **UNITAR (informal advisor)** — resonance with UN-level policy.  
-- **Open Collective Europe** — transparent funding & audit.  
+- **Open Collective** — transparent funding & audit.  
 - **The Leading Niche (LeadWithAI Podcast)** — narrative & spotlight.  
-- **The AI Alliance** — webinars & open-source collaboration.  
+- **The AI Alliance** — webinars & and Ecosystem Participation with Alignment. 
 - **FlyRankAI** — internship pipeline for continuity.
 - **DPGA**: Digital Public Goods Alliance for NGO/Non-Profit, Pilot Program,...
 - **Zenodo**: Open Research Platform that funded by European Union. 
