@@ -102,6 +102,9 @@ Together, these projects form a **distributed cognitive infrastructure** — bri
 - **DPGA**: Digital Public Goods Alliance for NGO/Non-Profit, Pilot Program,...
 - **Zenodo**: Open Research Platform that funded by European Union. 
 - **Lounge.ai**: Open Platform for founders.
+- **CodeBerg**: EU/Germany Non-Profit Platform for Independent Initiatives 
+- **Hugging Face**: Interoperability institution for Open-Source Organization. 
+
 ---
 
 ## 🧭 About the Founder
