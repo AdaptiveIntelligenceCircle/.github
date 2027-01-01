@@ -120,6 +120,22 @@ Tri has participated in international discussions and events related to AI gover
 
 ---
 
+## 🌐 Open Standards & Compliance
+
+To ensure interoperability, auditability, and long-term public utility in alignment with Digital Public Goods (DPG) criteria, this repository adheres to the following open technical standards and open protocol specifications:
+
+### 1. International Technical & Data Standards
+* **Programming & System Interfaces:** ISO/IEC 14882:2024 (C++23) and POSIX.1-2017 (IEEE Std 1003.1) for deterministic low-level execution and cross-platform compatibility.
+* **Data Interchange & Configuration:** RFC 8259 (JSON), YAML 1.2, and CommonMark (Markdown) for machine-readable logs, behavioral schemas, and documentation.
+* **Security & Vulnerability Disclosure:** ISO/IEC 29147 (Information technology — Security techniques — Vulnerability disclosure), implemented via `Security.md`.
+* **Software Supply Chain & Licensing:** SPDX (System Package Data Exchange, ISO/IEC 5962) standard license identifiers (`GPL-3.0-or-later`).
+
+### 2. Open Protocol Specifications (AIC Ecosystem)
+* **Ethical-from-Kernel & Fail-Closed Norms:** Openly specified in the `/protocol` and `/docs` directories, enforcing deterministic refusal (`Deny`) and human-in-the-loop gating (`NeedHuman`) without proprietary lock-in.
+* **Zero-PII & Privacy-by-Design:** Strictly avoids collection, storage, or transmission of Personally Identifiable Information (PII), aligned with GDPR and Vietnam's Law on Cybersecurity / Law on Artificial Intelligence.
+
+--- 
+
 ## ⭐ Support the Ecosystem
 
 You can support this open-source effort by:
